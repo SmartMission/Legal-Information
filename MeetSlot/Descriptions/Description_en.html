@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeetSlot – App Description & User Guide</title>
+    <style>
+        :root {
+            --primary-color: #007AFF;
+            --secondary-color: #5856D6;
+            --success-color: #34C759;
+            --warning-color: #FF9500;
+            --danger-color: #FF3B30;
+            --bg-color: #F2F2F7;
+            --card-bg: #FFFFFF;
+            --text-primary: #1C1C1E;
+            --text-secondary: #8E8E93;
+            --border-color: #E5E5EA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-color: #F2F2F7;
+            margin-bottom: 30px;
+            border-radius: 20px;
+        }
+
+        .app-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 22px;
+            margin: 0 auto 20px;
+            box-shadow: 0 10px 30px rgba(0, 122, 255, 0.3);
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        h3 {
+            color: var(--text-primary);
+            margin: 20px 0 12px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 16px;
+            background: var(--bg-color);
+            border-radius: 12px;
+        }
+
+        .feature-icon {
+            font-size: 24px;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--card-bg);
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        .status-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        .status-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        .status-confirmed { background: rgba(52, 199, 89, 0.15); color: var(--success-color); }
+        .status-fix { background: rgba(0, 122, 255, 0.15); color: var(--primary-color); }
+        .status-select { background: rgba(255, 149, 0, 0.15); color: var(--warning-color); }
+        .status-edit { background: rgba(255, 59, 48, 0.15); color: var(--danger-color); }
+        .status-waiting { background: rgba(142, 142, 147, 0.15); color: var(--text-secondary); }
+
+        .steps {
+            counter-reset: step-counter;
+            list-style: none;
+            padding: 0;
+        }
+
+        .steps li {
+            counter-increment: step-counter;
+            padding: 16px 0 16px 50px;
+            position: relative;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .steps li:last-child {
+            border-bottom: none;
+        }
+
+        .steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 32px;
+            height: 32px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .tab-overview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .tab-item {
+            text-align: center;
+            padding: 20px;
+            background: var(--bg-color);
+            border-radius: 12px;
+        }
+
+        .tab-icon {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .premium-box {
+            background: linear-gradient(135deg, rgba(0, 122, 255, 0.1), rgba(88, 86, 214, 0.1));
+            border: 2px solid var(--primary-color);
+            border-radius: 16px;
+            padding: 24px;
+            margin: 20px 0;
+        }
+
+        .premium-box h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        .button-item {
+            text-align: center;
+            padding: 16px;
+            background: var(--bg-color);
+            border-radius: 12px;
+        }
+
+        .button-icon {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-secondary);
+            font-size: 0.9em;
+            margin-top: 40px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .note {
+            background: rgba(255, 149, 0, 0.1);
+            border-left: 4px solid var(--warning-color);
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tip {
+            background: rgba(52, 199, 89, 0.1);
+            border-left: 4px solid var(--success-color);
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            .container { padding: 12px; }
+            .card { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="AppIconFree.png" alt="MeetSlot App Icon" class="app-icon">
+            <h1>MeetSlot</h1>
+            <p class="subtitle">Find common appointments – simple and efficient</p>
+        </header>
+
+        <!-- App Description -->
+        <section class="card">
+            <h2>About MeetSlot</h2>
+            <p>
+                <strong>MeetSlot</strong> is an intelligent app for scheduling shared appointments.
+                It helps you quickly and easily find time slots that work for all participants –
+                without endless email chains and calendar comparisons.
+            </p>
+            <p style="margin-top: 12px;">
+                The app syncs with your calendar, considers the availability of all participants
+                and suggests optimal appointments. Perfect for teams, families, clubs and friends.
+            </p>
+
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <div>
+                        <strong>Intelligent Scheduling</strong><br>
+                        Automatic calculation of common free times
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <div>
+                        <strong>QR Code & Links</strong><br>
+                        Easily share invitations via QR code or link
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔄</div>
+                    <div>
+                        <strong>iCloud Sync</strong><br>
+                        Automatic synchronization across all devices
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📆</div>
+                    <div>
+                        <strong>Calendar Integration</strong><br>
+                        Direct connection to your iOS calendar
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔔</div>
+                    <div>
+                        <strong>Notifications</strong><br>
+                        Always up to date on responses
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🔐</div>
+                    <div>
+                        <strong>Privacy</strong><br>
+                        Face ID / Touch ID protection for sensitive data
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Getting Started -->
+        <section class="card">
+            <h2>Getting Started</h2>
+            <p>When you first launch MeetSlot, it guides you through a short setup:</p>
+            <ol class="steps">
+                <li>
+                    <strong>Set your name</strong><br>
+                    Enter your name – so participants know who the invitation is from.
+                </li>
+                <li>
+                    <strong>Allow calendar access</strong><br>
+                    MeetSlot needs access to your calendar to check availability and add appointments.
+                </li>
+                <li>
+                    <strong>Select calendars</strong><br>
+                    Choose which calendars should be considered for availability checking.
+                </li>
+                <li>
+                    <strong>Camera access (optional)</strong><br>
+                    For scanning QR codes on invitations.
+                </li>
+                <li>
+                    <strong>Allow notifications</strong><br>
+                    Receive notifications about new invitations and responses.
+                </li>
+                <li>
+                    <strong>Biometric security (optional)</strong><br>
+                    Protect the app with Face ID or Touch ID.
+                </li>
+            </ol>
+        </section>
+
+        <!-- The Four Areas -->
+        <section class="card">
+            <h2>The Four Areas of the App</h2>
+            <p>MeetSlot is divided into four main areas that you can access via the tab bar at the bottom of the screen:</p>
+
+            <div class="tab-overview">
+                <div class="tab-item">
+                    <div class="tab-icon">📅</div>
+                    <strong>Organize</strong><br>
+                    <small>Create and manage meetings</small>
+                </div>
+                <div class="tab-item">
+                    <div class="tab-icon">✉️</div>
+                    <strong>Invitations</strong><br>
+                    <small>Respond to invitations</small>
+                </div>
+                <div class="tab-item">
+                    <div class="tab-icon">👥</div>
+                    <strong>Your Meetings</strong><br>
+                    <small>Overview of all meetings</small>
+                </div>
+                <div class="tab-item">
+                    <div class="tab-icon">⚙️</div>
+                    <strong>Settings</strong><br>
+                    <small>Configure the app</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organize Meeting -->
+        <section class="card">
+            <h2>📅 Organize a Meeting</h2>
+
+            <h3>Create a New Meeting</h3>
+            <ol class="steps">
+                <li>
+                    <strong>Enter title</strong><br>
+                    Give your meeting a meaningful name.
+                </li>
+                <li>
+                    <strong>Set duration</strong><br>
+                    Choose the desired meeting duration (e.g., 30 minutes, 1 hour, 2 hours).
+                </li>
+                <li>
+                    <strong>Define time frame</strong><br>
+                    Set the time period(s) when the meeting should take place.
+                    You can add multiple separate time frames.
+                </li>
+                <li>
+                    <strong>Set exclusion criteria (optional)</strong><br>
+                    Define times that are not suitable:
+                    <ul style="margin-top: 8px; margin-left: 20px;">
+                        <li>Exclude certain weekdays</li>
+                        <li>Block fixed times of day (e.g., lunch break)</li>
+                        <li>Block specific date ranges</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Plan sessions (optional)</strong><br>
+                    Divide the meeting into multiple sessions with breaks.
+                </li>
+            </ol>
+
+            <h3>Invite Participants</h3>
+            <p>After creating the meeting, you can invite participants in various ways:</p>
+            <div class="button-grid">
+                <div class="button-item">
+                    <div class="button-icon">📷</div>
+                    <strong>QR Code</strong><br>
+                    <small>Show for scanning</small>
+                </div>
+                <div class="button-item">
+                    <div class="button-icon">🔗</div>
+                    <strong>Share Link</strong><br>
+                    <small>Via message, mail, etc.</small>
+                </div>
+                <div class="button-item">
+                    <div class="button-icon">📤</div>
+                    <strong>Share Sheet</strong><br>
+                    <small>iOS share menu</small>
+                </div>
+            </div>
+
+            <div class="tip">
+                <strong>Tip:</strong> Participants can join the invitation by opening the link,
+                scanning the QR code, or manually entering the meeting code in the app.
+            </div>
+
+            <h3>Understand Meeting Status</h3>
+            <p>Your organized meetings are displayed with color coding:</p>
+            <div class="status-legend">
+                <span class="status-item status-confirmed">● Confirmed</span>
+                <span class="status-item status-fix">● Fix appointment</span>
+                <span class="status-item status-select">● Select participants</span>
+                <span class="status-item status-edit">● Editing needed</span>
+                <span class="status-item status-waiting">● Awaiting responses</span>
+            </div>
+
+            <h3>Find a Common Appointment</h3>
+            <ol class="steps">
+                <li>
+                    <strong>Wait for responses</strong><br>
+                    Once participants have sent their availability, you will see common free times.
+                </li>
+                <li>
+                    <strong>Select participants</strong><br>
+                    Choose who should attend the meeting. The app shows you which combinations are possible.
+                </li>
+                <li>
+                    <strong>Use intelligent optimization</strong><br>
+                    The app suggests which participants would need to be excluded to enable a larger group.
+                </li>
+                <li>
+                    <strong>Fix the appointment</strong><br>
+                    Select the final appointment from the common availabilities.
+                </li>
+                <li>
+                    <strong>Add to calendar</strong><br>
+                    The confirmed appointment is automatically added to your calendar and communicated to all participants.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Respond to Invitations -->
+        <section class="card">
+            <h2>✉️ Respond to Invitations</h2>
+
+            <h3>Receive an Invitation</h3>
+            <p>You can be invited to a meeting in several ways:</p>
+            <ul style="margin-left: 20px; margin-top: 8px;">
+                <li>By opening a MeetSlot link</li>
+                <li>By scanning a QR code</li>
+                <li>By manually entering a meeting code</li>
+            </ul>
+
+            <h3>Send Availability</h3>
+            <ol class="steps">
+                <li>
+                    <strong>Open invitation</strong><br>
+                    Tap on the invitation in the "Invitations" tab.
+                </li>
+                <li>
+                    <strong>Check calendar</strong><br>
+                    MeetSlot automatically shows your free times based on your calendar.
+                </li>
+                <li>
+                    <strong>Set own exclusions (optional)</strong><br>
+                    Block additional times when you are not available.
+                </li>
+                <li>
+                    <strong>Select slots</strong><br>
+                    Choose the times when you can attend.
+                </li>
+                <li>
+                    <strong>Send response</strong><br>
+                    Send your availability to the organizer.
+                </li>
+            </ol>
+
+            <h3>Invitation Status</h3>
+            <div class="status-legend">
+                <span class="status-item status-confirmed">● Appointment confirmed</span>
+                <span class="status-item status-fix">● Update possible</span>
+                <span class="status-item status-select">● Update needed</span>
+                <span class="status-item status-edit">● Response pending</span>
+            </div>
+
+            <div class="note">
+                <strong>Note:</strong> If your calendar changes, you will be notified and can
+                update your availability.
+            </div>
+        </section>
+
+        <!-- Your Meetings -->
+        <section class="card">
+            <h2>👥 Your Meetings</h2>
+            <p>
+                The "Your Meetings" area gives you an overview of all your meetings –
+                both those you organize and those you are invited to.
+            </p>
+            <ul style="margin-left: 20px; margin-top: 12px;">
+                <li><strong>As organizer:</strong> See all meetings you created and their status</li>
+                <li><strong>As participant:</strong> All invitations and confirmed appointments</li>
+                <li><strong>Filter options:</strong> Filter and sort by status</li>
+                <li><strong>Pull-to-Refresh:</strong> Pull down to refresh</li>
+            </ul>
+        </section>
+
+        <!-- Settings -->
+        <section class="card">
+            <h2>⚙️ Settings</h2>
+
+            <h3>Personal Settings</h3>
+            <ul style="margin-left: 20px;">
+                <li><strong>Name:</strong> Your displayed name on invitations</li>
+                <li><strong>Default duration:</strong> Preselected meeting duration for new meetings</li>
+                <li><strong>Default weekdays:</strong> Your available weekdays</li>
+                <li><strong>Excluded times:</strong> Regularly blocked times (e.g., sports, family)</li>
+            </ul>
+
+            <h3>Calendar</h3>
+            <ul style="margin-left: 20px;">
+                <li>Selection of calendars to consider</li>
+                <li>Use all calendars or only selected ones</li>
+            </ul>
+
+            <h3>Security & Privacy</h3>
+            <ul style="margin-left: 20px;">
+                <li><strong>Biometric lock:</strong> Face ID / Touch ID for app access</li>
+                <li><strong>Delete data:</strong> Irrevocably delete all local and iCloud data</li>
+            </ul>
+
+            <h3>MeetSlot Premium</h3>
+            <div class="premium-box">
+                <h3>⭐ MeetSlot Premium</h3>
+                <p><strong>Your first meeting is free.</strong> You need Premium to organize additional meetings.</p>
+                <div class="feature-grid" style="margin-top: 16px;">
+                    <div class="feature-item">
+                        <div class="feature-icon">∞</div>
+                        <div><strong>Unlimited meetings</strong></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">👥</div>
+                        <div><strong>Unlimited participants</strong></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔔</div>
+                        <div><strong>All notifications</strong></div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📷</div>
+                        <div><strong>QR code sharing</strong></div>
+                    </div>
+                </div>
+                <p style="margin-top: 16px;">
+                    <strong>Available subscriptions:</strong> Monthly or yearly (cheaper)
+                </p>
+            </div>
+        </section>
+
+        <!-- Tips & Tricks -->
+        <section class="card">
+            <h2>💡 Tips & Tricks</h2>
+
+            <h3>For Organizers</h3>
+            <ul style="margin-left: 20px;">
+                <li>Use multiple time frames to offer flexibility (e.g., "This week mornings OR next week afternoons")</li>
+                <li>Set realistic exclusion criteria to avoid unnecessary coordination rounds</li>
+                <li>Intelligent optimization shows you how to reach a large group with few cancellations</li>
+                <li>After confirming the appointment, all participants automatically receive a calendar invitation</li>
+            </ul>
+
+            <h3>For Participants</h3>
+            <ul style="margin-left: 20px;">
+                <li>Keep your calendar up to date – MeetSlot uses it for availability calculation</li>
+                <li>Respond promptly to invitations so the organizer can plan</li>
+                <li>If your calendar changes, you will automatically be asked to update</li>
+            </ul>
+
+            <h3>General</h3>
+            <ul style="margin-left: 20px;">
+                <li>The app automatically syncs via iCloud – use MeetSlot on all your devices</li>
+                <li>Badge counters on the tabs show you where action is required</li>
+                <li>Tap on notifications to jump directly to the relevant meeting</li>
+            </ul>
+        </section>
+
+        <!-- System Requirements -->
+        <section class="card">
+            <h2>📋 System Requirements</h2>
+            <ul style="margin-left: 20px;">
+                <li>iPhone with iOS 17.0 or later</li>
+                <li>iCloud account for synchronization</li>
+                <li>Calendar app with at least one calendar</li>
+                <li>Internet connection for cloud sync</li>
+                <li>Camera for QR code scanning (optional)</li>
+            </ul>
+        </section>
+
+        <!-- Support -->
+        <section class="card">
+            <h2>❓ Help & Support</h2>
+            <p>
+                If you have questions or problems with MeetSlot, contact us directly at <a href="mailto:smartmission@web.de">smartmission@web.de</a>.
+            </p>
+        </section>
+
+        <footer>
+            <p>© 2026 SmartMission – MeetSlot</p>
+            <p style="margin-top: 8px;">
+                <a href="https://smartmission.github.io/Legal-Information/MeetSlot/PrivacyPolicies/PrivacyPolicy_en.html" style="color: var(--primary-color); text-decoration: none;">Privacy Policy</a>
+                | 
+                <a href="https://smartmission.github.io/Legal-Information/MeetSlot/LegalNotices/LegalNotice_en.html" style="color: var(--primary-color); text-decoration: none;">Legal Notice</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
