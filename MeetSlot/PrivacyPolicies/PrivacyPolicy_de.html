@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung – MeetSlot</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #007AFF;
+            border-bottom: 2px solid #007AFF;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-top: 30px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+        }
+        a {
+            color: #007AFF;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .contact-info {
+            background-color: #f5f5f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        .data-table th {
+            background-color: #f5f5f7;
+        }
+        .info-box {
+            background-color: #e8f4fd;
+            border-left: 4px solid #007AFF;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Datenschutzerklärung</h1>
+
+    <h2>1. Verantwortlicher</h2>
+    <p>Verantwortlich für die Datenverarbeitung im Zusammenhang mit dieser App ist:</p>
+    <div class="contact-info">
+        <strong>Stephan Mett</strong><br>
+        c/o CALF<br>
+        Einsteinring 30<br>
+        85609 Aschheim<br>
+        Deutschland<br>
+        E-Mail: <a href="mailto:smartmission@web.de">smartmission@web.de</a>
+    </div>
+
+    <h2>2. Allgemeines zur Datenverarbeitung</h2>
+    <p>Der Schutz Ihrer Daten ist uns wichtig. MeetSlot wurde mit dem Grundsatz entwickelt, so wenige Daten wie nötig zu verarbeiten. Die App funktioniert grundsätzlich ohne Registrierung oder Nutzerkonto. Für bestimmte Funktionen (Synchronisation zwischen Geräten, Meeting-Einladungen) ist jedoch eine Internetverbindung und ein iCloud-Konto erforderlich.</p>
+
+    <h2>3. Datenverarbeitung im Detail</h2>
+
+    <h3>3.1 Datenübertragung an Apple iCloud (CloudKit)</h3>
+    <div class="info-box">
+        <strong>Was an iCloud übertragen wird:</strong>
+        <ul>
+            <li><strong>Meeting-Daten:</strong> Titel, Zeitraum, Organisator-Name, Teilnehmernamen</li>
+            <li><strong>Verfügbarkeits-Slots:</strong> Freie Zeitfenster aller Teilnehmer</li>
+            <li><strong>Meeting-Sessions:</strong> Aufgeteilte Meeting-Zeiten mit Unterbrechungen</li>
+            <li><strong>Kalender-Event-IDs:</strong> Externe Identifikatoren von erstellten Kalendereinträgen</li>
+            <li><strong>Share-URLs:</strong> Links zum Teilen von Meetings mit anderen Teilnehmern</li>
+            <li><strong>iCloud User Record ID:</strong> Eindeutige Kennung Ihres iCloud-Kontos (von Apple verwaltet)</li>
+        </ul>
+    </div>
+
+    <p><strong>Speicherorte in iCloud:</strong></p>
+    <ul>
+        <li><strong>Private Database:</strong> Meetings, die Sie als Organisator erstellt haben – nur für Sie sichtbar</li>
+        <li><strong>Shared Database:</strong> Meetings, an denen Sie als Teilnehmer teilnehmen – sichtbar für alle eingeladenen Teilnehmer</li>
+    </ul>
+
+    <div class="warning-box">
+        <strong>Was NICHT an iCloud übertragen wird:</strong>
+        <ul>
+            <li>Ihre vollständigen Kalenderinhalte (nur frei/belegt-Status der abgefragten Zeiträume)</li>
+            <li>Kontaktdaten aus Ihrem Adressbuch</li>
+            <li>Standortdaten</li>
+            <li>Nutzungsstatistiken oder Tracking-Daten</li>
+            <li>Inhalte anderer Apps</li>
+        </ul>
+    </div>
+
+    <h3>3.2 Kalender-Zugriff (EventKit)</h3>
+    <p>Die App greift auf Ihren Kalender zu, um:</p>
+    <ul>
+        <li><strong>Lesend:</strong> Freie und belegte Zeitfenster zu ermitteln (nur Verfügbarkeitsstatus, keine Termindetails)</li>
+        <li><strong>Schreibend:</strong> Neue Termine zu erstellen, die durch MeetSlot gefunden wurden (mit Ihrem ausdrücklichen Einverständnis pro Termin)</li>
+    </ul>
+    <p>Es werden keine bestehenden Kalender-Termine verändert oder gelöscht. Die App liest nur den Verfügbarkeitsstatus (frei/belegt), nicht die Inhalte Ihrer Termine.</p>
+
+    <h3>3.3 Lokale Speicherung auf dem Gerät</h3>
+    <p>Folgende Daten werden ausschließlich lokal auf Ihrem Gerät gespeichert (UserDefaults) und nicht übertragen:</p>
+    <ul>
+        <li>App-Einstellungen und Präferenzen (z. B. Standard-Meeting-Dauer)</li>
+        <li>Ausgewählte Wochentage und Ausschlusszeiten</li>
+        <li>Onboarding-Status</li>
+        <li>Biometrische Authentifizierungs-Einstellungen</li>
+    </ul>
+
+    <h3>3.4 Kamera-Zugriff</h3>
+    <p>Die Kamera wird ausschließlich für das Scannen von QR-Codes verwendet, um Meeting-Einladungen zu empfangen. Es werden keine Fotos oder Videos aufgenommen oder gespeichert.</p>
+
+    <h3>3.5 Biometrische Authentifizierung</h3>
+    <p>Bei aktivierter App-Sperre wird Face ID oder Touch ID zur Authentifizierung verwendet. Die biometrischen Daten verlassen Ihr Gerät nicht und werden nicht von der App gespeichert – die Authentifizierung erfolgt vollständig durch das Betriebssystem.</p>
+
+    <h3>3.6 Push-Benachrichtigungen</h3>
+    <p>Bei Ihrer ausdrücklichen Einwilligung sendet die App Push-Benachrichtigungen über:</p>
+    <ul>
+        <li>Neue Meeting-Einladungen</li>
+        <li>Änderungen an Meetings, an denen Sie teilnehmen</li>
+        <li>Antworten von Teilnehmern</li>
+    </ul>
+    <p>Die Push-Benachrichtigungen werden über den Apple Push Notification Service (APNs) vermittelt. Apple erhält dabei technische Metadaten (Geräte-Token), aber nicht die Inhalte der Nachrichten.</p>
+
+    <h3>3.7 In-App-Käufe und Abonnements (StoreKit)</h3>
+    <p>MeetSlot bietet optionale Abonnements über den Apple App Store an. Die Abwicklung erfolgt vollständig über Apple. Der Entwickler erhält keine Zugangsdaten zu Ihrem Apple-Konto oder Ihren Zahlungsinformationen. Apple stellt dem Entwickler lediglich Informationen über den Status Ihres Abonnements zur Verfügung (aktiv/inaktiv), um die App-Funktionen freizuschalten.</p>
+
+    <h3>3.8 Absturzberichte</h3>
+    <p>Bei einem Absturz der App kann das Betriebssystem (iOS/iPadOS) automatisch anonymisierte Diagnosedaten an Apple Inc. übermitteln. Dies geschieht ausschließlich, wenn Sie in den Systemeinstellungen die Option „Analysen & Verbesserungen – Mit App-Entwicklern teilen" aktiviert haben. Diese Daten dienen ausschließlich der Verbesserung der App-Stabilität.</p>
+
+    <h2>4. Rechtsgrundlagen der Verarbeitung</h2>
+    <table class="data-table">
+        <tr>
+            <th>Verarbeitung</th>
+            <th>Rechtsgrundlage (DSGVO)</th>
+        </tr>
+        <tr>
+            <td>CloudKit-Synchronisation (Meeting-Daten, Slots)</td>
+            <td>Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung – Bereitstellung der von Ihnen genutzten Sync-Funktion)</td>
+        </tr>
+        <tr>
+            <td>Kalender-Zugriff (Lesen/Schreiben)</td>
+            <td>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung – wird bei jeder Nutzung abgefragt)</td>
+        </tr>
+        <tr>
+            <td>Push-Benachrichtigungen</td>
+            <td>Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)</td>
+        </tr>
+        <tr>
+            <td>In-App-Käufe/Abonnements</td>
+            <td>Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung)</td>
+        </tr>
+        <tr>
+            <td>Lokale Speicherung (Einstellungen)</td>
+            <td>Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung – Bereitstellung der App-Funktionen)</td>
+        </tr>
+    </table>
+
+    <h2>5. Empfänger von Daten</h2>
+    <p><strong>Apple Inc.</strong> (One Apple Park Way, Cupertino, CA 95014, USA) ist Empfänger der über CloudKit, Push-Benachrichtigungen, StoreKit und ggf. Absturzberichte verarbeiteten Daten. Apple agiert dabei als eigenständiger Verantwortlicher im Sinne der DSGVO. Informationen zur Datenverarbeitung durch Apple finden Sie unter: <a href="https://www.apple.com/de/privacy/" target="_blank">https://www.apple.com/de/privacy/</a></p>
+
+    <p><strong>Andere Meeting-Teilnehmer:</strong> Wenn Sie an einem Meeting teilnehmen, sehen die anderen Teilnehmer Ihren Namen und Ihre Verfügbarkeits-Slots für dieses Meeting. Dies ist für die Funktionalität der App erforderlich.</p>
+
+    <p>Eine Weitergabe an weitere Dritte findet nicht statt.</p>
+
+    <h2>6. Speicherdauer</h2>
+    <p><strong>CloudKit-Daten:</strong> Meetings werden beim nächsten App-Start automatisch gelöscht, sobald der Planungszeitraum abgelaufen ist oder – bei bereits fixierten Meetings – die Endzeit des fixierten Termins überschritten wurde. Beim Löschen durch den Organisator werden auch die Teilnehmer per Push-Benachrichtigung informiert; das Meeting verschwindet dann aus deren Ansicht. Die automatische Löschung erfolgt nicht im Hintergrund: Wird die App nach Ablauf eines Meetings nicht geöffnet, bleiben die Daten in iCloud gespeichert, bis die App wieder gestartet wird. Darüber hinaus können Sie Meetings jederzeit manuell in der App löschen. Bei Deinstallation der App ohne vorherigen App-Start können CloudKit-Daten bestehen bleiben.</p>
+    <p><strong>Lokale Daten:</strong> Werden mit der Deinstallation der App gelöscht.</p>
+    <p><strong>Kalendereinträge:</strong> Von Ihnen erstellte Termine bleiben in Ihrem Kalender, bis Sie sie manuell löschen.</p>
+
+    <h2>7. Ihre Rechte</h2>
+    <p>Sie haben im Rahmen der gesetzlichen Bestimmungen folgende Rechte:</p>
+    <ul>
+        <li><strong>Auskunft</strong> (Art. 15 DSGVO) über Ihre gespeicherten Daten</li>
+        <li><strong>Berichtigung</strong> (Art. 16 DSGVO) unrichtiger Daten</li>
+        <li><strong>Löschung</strong> (Art. 17 DSGVO) Ihrer Daten</li>
+        <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO)</li>
+        <li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO)</li>
+        <li><strong>Widerspruch</strong> (Art. 21 DSGVO) gegen die Verarbeitung</li>
+        <li><strong>Widerruf</strong> erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO)</li>
+    </ul>
+    <p>Zur Ausübung Ihrer Rechte wenden Sie sich an: <a href="mailto:smartmission@web.de">smartmission@web.de</a></p>
+
+    <p>Zudem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren.</p>
+
+    <h2>8. Datenübertragung in Drittländer</h2>
+    <p>Apple Inc. hat seinen Sitz in den USA. Die Datenübertragung erfolgt auf Grundlage des EU-US Data Privacy Framework (Angemessenheitsbeschluss der EU-Kommission) bzw. über Standardvertragsklauseln. Details finden Sie in der Datenschutzerklärung von Apple.</p>
+
+    <h2>9. Änderungen dieser Datenschutzerklärung</h2>
+    <p>Diese Datenschutzerklärung kann gelegentlich angepasst werden, um sie an technische oder rechtliche Änderungen anzupassen. Die jeweils aktuelle Fassung finden Sie in der App unter „Einstellungen" oder auf der Website des Entwicklers.</p>
+
+    <div class="footer">
+        <p>Stand: Dezember 2026</p>
+        <p><a href="index.html">Zurück zur Homepage</a> | <a href="../LegalNotices/LegalNotice_de.html">Impressum</a></p>
+    </div>
+</body>
+</html>

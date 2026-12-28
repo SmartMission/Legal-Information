@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy – MeetSlot</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #007AFF;
+            border-bottom: 2px solid #007AFF;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-top: 30px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+        }
+        a {
+            color: #007AFF;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .contact-info {
+            background-color: #f5f5f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        .data-table th {
+            background-color: #f5f5f7;
+        }
+        .info-box {
+            background-color: #e8f4fd;
+            border-left: 4px solid #007AFF;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+
+    <h2>1. Controller</h2>
+    <p>The controller for data processing in connection with this app is:</p>
+    <div class="contact-info">
+        <strong>Stephan Mett</strong><br>
+        c/o CALF<br>
+        Einsteinring 30<br>
+        85609 Aschheim<br>
+        Germany<br>
+        Email: <a href="mailto:smartmission@web.de">smartmission@web.de</a>
+    </div>
+
+    <h2>2. General information on data processing</h2>
+    <p>The protection of your data is important to us. MeetSlot was developed according to the principle of processing as little data as possible. The app basically works without registration or a user account. However, certain functions (synchronisation between devices, meeting invitations) require an internet connection and an iCloud account.</p>
+
+    <h2>3. Data processing in detail</h2>
+
+    <h3>3.1 Data transfer to Apple iCloud (CloudKit)</h3>
+    <div class="info-box">
+        <strong>What is transferred to iCloud:</strong>
+        <ul>
+            <li><strong>Meeting data:</strong> title, time period, organiser name, participant names</li>
+            <li><strong>Availability slots:</strong> free time slots of all participants</li>
+            <li><strong>Meeting sessions:</strong> divided meeting times with interruptions</li>
+            <li><strong>Calendar event IDs:</strong> external identifiers of created calendar entries</li>
+            <li><strong>Share URLs:</strong> links for sharing meetings with other participants</li>
+            <li><strong>iCloud User Record ID:</strong> unique identifier of your iCloud account (managed by Apple)</li>
+        </ul>
+    </div>
+
+    <p><strong>Storage locations in iCloud:</strong></p>
+    <ul>
+        <li><strong>Private Database:</strong> meetings you created as organiser – only visible to you</li>
+        <li><strong>Shared Database:</strong> meetings you participate in as a participant – visible to all invited participants</li>
+    </ul>
+
+    <div class="warning-box">
+        <strong>What is NOT transferred to iCloud:</strong>
+        <ul>
+            <li>Your complete calendar contents (only free/busy status of the queried time periods)</li>
+            <li>Contact data from your address book</li>
+            <li>Location data</li>
+            <li>Usage statistics or tracking data</li>
+            <li>Contents of other apps</li>
+        </ul>
+    </div>
+
+    <h3>3.2 Calendar access (EventKit)</h3>
+    <p>The app accesses your calendar in order to:</p>
+    <ul>
+        <li><strong>Read:</strong> determine free and busy time slots (availability status only, no appointment details)</li>
+        <li><strong>Write:</strong> create new appointments found through MeetSlot (with your explicit consent per appointment)</li>
+    </ul>
+    <p>No existing calendar appointments are changed or deleted. The app only reads the availability status (free/busy), not the contents of your appointments.</p>
+
+    <h3>3.3 Local storage on the device</h3>
+    <p>The following data is stored exclusively locally on your device (UserDefaults) and is not transferred:</p>
+    <ul>
+        <li>App settings and preferences (e.g. default meeting duration)</li>
+        <li>Selected weekdays and exclusion times</li>
+        <li>Onboarding status</li>
+        <li>Biometric authentication settings</li>
+    </ul>
+
+    <h3>3.4 Camera access</h3>
+    <p>The camera is used exclusively for scanning QR codes in order to receive meeting invitations. No photos or videos are taken or stored.</p>
+
+    <h3>3.5 Biometric authentication</h3>
+    <p>When the app lock is activated, Face ID or Touch ID is used for authentication. The biometric data does not leave your device and is not stored by the app – authentication is performed entirely by the operating system.</p>
+
+    <h3>3.6 Push notifications</h3>
+    <p>With your explicit consent, the app sends push notifications about:</p>
+    <ul>
+        <li>New meeting invitations</li>
+        <li>Changes to meetings you participate in</li>
+        <li>Responses from participants</li>
+    </ul>
+    <p>Push notifications are delivered via the Apple Push Notification Service (APNs). Apple receives technical metadata (device token), but not the contents of the messages.</p>
+
+    <h3>3.7 In-app purchases and subscriptions (StoreKit)</h3>
+    <p>MeetSlot offers optional subscriptions via the Apple App Store. Processing is carried out entirely by Apple. The developer receives no access data to your Apple account or your payment information. Apple only provides the developer with information about the status of your subscription (active/inactive) in order to unlock the app functions.</p>
+
+    <h3>3.8 Crash reports</h3>
+    <p>If the app crashes, the operating system (iOS/iPadOS) may automatically transmit anonymised diagnostic data to Apple Inc. This only happens if you have activated the option "Analytics & Improvements – Share with App Developers" in the system settings. This data is used exclusively to improve app stability.</p>
+
+    <h2>4. Legal bases of processing</h2>
+    <table class="data-table">
+        <tr>
+            <th>Processing</th>
+            <th>Legal basis (GDPR)</th>
+        </tr>
+        <tr>
+            <td>CloudKit synchronisation (meeting data, slots)</td>
+            <td>Art. 6(1)(b) GDPR (performance of a contract – provision of the sync function you use)</td>
+        </tr>
+        <tr>
+            <td>Calendar access (read/write)</td>
+            <td>Art. 6(1)(a) GDPR (consent – requested with each use)</td>
+        </tr>
+        <tr>
+            <td>Push notifications</td>
+            <td>Art. 6(1)(a) GDPR (consent)</td>
+        </tr>
+        <tr>
+            <td>In-app purchases/subscriptions</td>
+            <td>Art. 6(1)(b) GDPR (performance of a contract)</td>
+        </tr>
+        <tr>
+            <td>Local storage (settings)</td>
+            <td>Art. 6(1)(b) GDPR (performance of a contract – provision of the app functions)</td>
+        </tr>
+    </table>
+
+    <h2>5. Recipients of data</h2>
+    <p><strong>Apple Inc.</strong> (One Apple Park Way, Cupertino, CA 95014, USA) is a recipient of the data processed via CloudKit, push notifications, StoreKit and, if applicable, crash reports. Apple acts as an independent controller within the meaning of the GDPR. Information on data processing by Apple can be found at: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
+
+    <p><strong>Other meeting participants:</strong> When you participate in a meeting, the other participants see your name and your availability slots for that meeting. This is necessary for the functionality of the app.</p>
+
+    <p>No data is passed on to other third parties.</p>
+
+    <h2>6. Storage duration</h2>
+    <p><strong>CloudKit data:</strong> Meetings are automatically deleted at the next app start as soon as the planning period has expired or – for already fixed meetings – the end time of the fixed appointment has been exceeded. When the organiser deletes a meeting, participants are also informed by push notification; the meeting then disappears from their view. Automatic deletion does not take place in the background: if the app is not opened after a meeting has expired, the data remains stored in iCloud until the app is started again. In addition, you can delete meetings manually in the app at any time. If the app is uninstalled without a prior app start, CloudKit data may remain.</p>
+    <p><strong>Local data:</strong> Is deleted when the app is uninstalled.</p>
+    <p><strong>Calendar entries:</strong> Appointments created by you remain in your calendar until you delete them manually.</p>
+
+    <h2>7. Your rights</h2>
+    <p>Within the framework of statutory provisions, you have the following rights:</p>
+    <ul>
+        <li><strong>Access</strong> (Art. 15 GDPR) to your stored data</li>
+        <li><strong>Rectification</strong> (Art. 16 GDPR) of incorrect data</li>
+        <li><strong>Erasure</strong> (Art. 17 GDPR) of your data</li>
+        <li><strong>Restriction of processing</strong> (Art. 18 GDPR)</li>
+        <li><strong>Data portability</strong> (Art. 20 GDPR)</li>
+        <li><strong>Objection</strong> (Art. 21 GDPR) to processing</li>
+        <li><strong>Revocation</strong> of consent granted (Art. 7(3) GDPR)</li>
+    </ul>
+    <p>To exercise your rights, contact: <a href="mailto:smartmission@web.de">smartmission@web.de</a></p>
+
+    <p>You also have the right to lodge a complaint with a data protection supervisory authority about the processing of your personal data.</p>
+
+    <h2>8. Data transfer to third countries</h2>
+    <p>Apple Inc. is based in the USA. Data transfer takes place on the basis of the EU-US Data Privacy Framework (adequacy decision of the European Commission) or standard contractual clauses. Details can be found in Apple's privacy policy.</p>
+
+    <h2>9. Changes to this privacy policy</h2>
+    <p>This privacy policy may occasionally be adapted to reflect technical or legal changes. The current version can be found in the app under "Settings" or on the developer's website.</p>
+
+    <div class="footer">
+        <p>Last updated: December 2026</p>
+        <p><a href="index.html">Back to homepage</a> | <a href="../LegalNotices/LegalNotice_en.html">Legal Notice</a></p>
+    </div>
+</body>
+</html>
